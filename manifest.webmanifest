@@ -1,0 +1,10 @@
+{
+  "name": "TAPIS PROFIT",
+  "short_name": "TAPIS PROFIT",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101827",
+  "description": "Production, ventes et achats de matières premières."
+}
